@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog – TechHub</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+<header class="site-header"><div class="nav-container">
+  <a href="index.html" class="logo">Tech<span>Hub</span></a>
+  <nav class="main-nav" id="main-nav">
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a>
+    <a href="portfolio.html">Portfolio</a><a href="team.html">Team</a>
+    <a href="blog.html" class="active">Blog</a><a href="contact.html">Contact</a>
+  </nav>
+  <button class="burger" id="burger"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="page-hero"><div class="container">
+  <span class="section-tag">Insights & Ideas</span>
+  <h1>The <span class="gradient-text">TechHub Blog</span></h1>
+  <p>Deep dives, industry insights and practical guides from our team of engineers and designers.</p>
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="blog-search-bar">
+    <input type="search" id="blog-search" placeholder="Search articles…" aria-label="Search blog posts" />
+    <button class="btn btn-primary" onclick="searchBlog()">Search</button>
+  </div>
+
+  <!-- Featured -->
+  <div style="background:var(--dark-card);border-radius:var(--radius-lg);border:1px solid rgba(26,107,209,0.3);overflow:hidden;margin-bottom:2.5rem;display:grid;grid-template-columns:1fr 1fr;gap:0" id="featured-post">
+    <div style="background:linear-gradient(135deg,var(--navy),rgba(26,107,209,0.4));display:flex;align-items:center;justify-content:center;font-size:5rem;min-height:280px">🚀</div>
+    <div style="padding:2.5rem">
+      <span class="blog-cat">Featured · Engineering</span>
+      <h2 style="margin:0.75rem 0 0.75rem;font-size:1.6rem">Why We Chose the MERN Stack for Our New Platform</h2>
+      <p style="color:var(--grey);font-size:0.9rem;margin-bottom:1.5rem">An in-depth look at the trade-offs we considered when selecting MongoDB, Express, React and Node for our new SaaS offering — and why we have no regrets.</p>
+      <div style="display:flex;align-items:center;gap:1rem">
+        <div class="author-avatar" style="width:36px;height:36px;font-size:0.7rem">PM</div>
+        <div><span style="font-size:0.85rem;font-weight:600">Priya Menon</span><br/><span style="font-size:0.78rem;color:var(--grey)">May 2, 2026 · 8 min read</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="blog-grid" id="blog-grid">
+    <article class="blog-card" data-title="state of web performance 2026">
+      <div class="blog-thumb" style="background:linear-gradient(135deg,#0A1931,#1A6BD1)">📊</div>
+      <div class="blog-body">
+        <div class="blog-meta"><span class="blog-cat">Performance</span> · April 28, 2026</div>
+        <h3>State of Web Performance in 2026</h3>
+        <p>Core Web Vitals are evolving. Here's what every developer needs to know about INP, LCP and the new Interaction to Next Paint metric.</p>
+        <span class="blog-read">Read article →</span>
+      </div>
+    </article>
+    <article class="blog-card" data-title="securing node.js apis owasp">
+      <div class="blog-thumb" style="background:linear-gradient(135deg,#1A2A1A,#27AE60)">🔒</div>
+      <div class="blog-body">
+        <div class="blog-meta"><span class="blog-cat">Security</span> · April 14, 2026</div>
+        <h3>Securing Node.js APIs: An OWASP Checklist</h3>
+        <p>A practical walkthrough of the OWASP Top 10 vulnerabilities and how to mitigate them in a modern Node.js/Express application.</p>
+        <span class="blog-read">Read article →</span>
+      </div>
+    </article>
+    <article class="blog-card" data-title="design tokens figma to code">
+      <div class="blog-thumb" style="background:linear-gradient(135deg,#2A1A2A,#8E44AD)">🎨</div>
+      <div class="blog-body">
+        <div class="blog-meta"><span class="blog-cat">Design</span> · April 5, 2026</div>
+        <h3>Design Tokens: From Figma to Production Code</h3>
+        <p>How we built a token pipeline that keeps our design system and codebase in perfect sync — no manual updates, ever.</p>
+        <span class="blog-read">Read article →</span>
+      </div>
+    </article>
+    <article class="blog-card" data-title="kubernetes cost optimisation aws">
+      <div class="blog-thumb" style="background:linear-gradient(135deg,#1A1A2A,#2980B9)">☁️</div>
+      <div class="blog-body">
+        <div class="blog-meta"><span class="blog-cat">DevOps</span> · March 22, 2026</div>
+        <h3>Kubernetes Cost Optimisation on AWS: Our Playbook</h3>
+        <p>We cut our cloud bill by 42% in 3 months. Here are the 7 strategies we used, ranked by impact and effort.</p>
+        <span class="blog-read">Read article →</span>
+      </div>
+    </article>
+    <article class="blog-card" data-title="react 19 new features guide">
+      <div class="blog-thumb" style="background:linear-gradient(135deg,#1A2A2A,#16A085)">⚛️</div>
+      <div class="blog-body">
+        <div class="blog-meta"><span class="blog-cat">Engineering</span> · March 10, 2026</div>
+        <h3>React 19: What's New and How We're Using It</h3>
+        <p>Server Actions, the use() hook, improved error boundaries — a practical tour of React 19's most impactful additions.</p>
+        <span class="blog-read">Read article →</span>
+      </div>
+    </article>
+    <article class="blog-card" data-title="gdpr compliance checklist 2026">
+      <div class="blog-thumb" style="background:linear-gradient(135deg,#2A1A1A,#C0392B)">📋</div>
+      <div class="blog-body">
+        <div class="blog-meta"><span class="blog-cat">Legal / Privacy</span> · February 28, 2026</div>
+        <h3>GDPR Compliance Checklist for Web Apps in 2026</h3>
+        <p>Updated for 2026 enforcement priorities. A no-nonsense checklist every web developer and product manager should keep handy.</p>
+        <span class="blog-read">Read article →</span>
+      </div>
+    </article>
+  </div>
+
+  <div id="no-results" style="display:none;text-align:center;padding:3rem;color:var(--grey)">No articles match your search. Try different keywords.</div>
+
+  <!-- Pagination -->
+  <div style="display:flex;justify-content:center;gap:0.5rem;margin-top:3rem">
+    <button class="filter-btn active">1</button>
+    <button class="filter-btn">2</button>
+    <button class="filter-btn">3</button>
+    <button class="filter-btn">Next →</button>
+  </div>
+</div></section>
+
+<footer class="site-footer"><div class="container">
+  <div class="footer-grid">
+    <div class="footer-brand"><a href="index.html" class="logo">Tech<span>Hub</span></a><p>Building digital products that matter.</p><div class="social-links"><a href="#">𝕏</a><a href="#">in</a><a href="#">⌥</a><a href="#">◎</a></div></div>
+    <div class="footer-col"><h4>Company</h4><a href="about.html">About</a><a href="team.html">Team</a></div>
+    <div class="footer-col"><h4>Services</h4><a href="services.html">All Services</a></div>
+    <div class="footer-col"><h4>Legal</h4><a href="privacy.html">Privacy Policy</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2026 TechHub.</p><p>Designed with ♥ by TechHub</p></div>
+</div></footer>
+<script src="main.js"></script>
+<script>
+function searchBlog() {
+  const q = document.getElementById('blog-search').value.toLowerCase().trim();
+  const cards = document.querySelectorAll('#blog-grid .blog-card');
+  let found = 0;
+  const featured = document.getElementById('featured-post');
+  cards.forEach(card => {
+    const text = card.dataset.title + ' ' + card.innerText.toLowerCase();
+    if (!q || text.includes(q)) { card.style.display = ''; found++; }
+    else card.style.display = 'none';
+  });
+  if (featured) featured.style.display = (!q || 'mern stack platform engineering'.includes(q)) ? '' : 'none';
+  document.getElementById('no-results').style.display = found === 0 && !(!q || 'mern stack platform engineering'.includes(q)) ? 'block' : 'none';
+}
+document.getElementById('blog-search').addEventListener('keyup', e => { if(e.key==='Enter') searchBlog(); });
+</script>
+</body>
+</html>

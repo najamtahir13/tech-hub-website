@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio – TechHub</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+<header class="site-header"><div class="nav-container">
+  <a href="index.html" class="logo">Tech<span>Hub</span></a>
+  <nav class="main-nav" id="main-nav">
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a>
+    <a href="portfolio.html" class="active">Portfolio</a>
+    <a href="team.html">Team</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a>
+  </nav>
+  <button class="burger" id="burger"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="page-hero"><div class="container">
+  <span class="section-tag">Our Work</span>
+  <h1>Projects That <span class="gradient-text">Speak for Themselves</span></h1>
+  <p>A curated selection of our most impactful work across industries and technologies.</p>
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="portfolio-filters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="web">Web</button>
+    <button class="filter-btn" data-filter="mobile">Mobile</button>
+    <button class="filter-btn" data-filter="cloud">Cloud</button>
+    <button class="filter-btn" data-filter="design">Design</button>
+  </div>
+  <div class="portfolio-grid" id="portfolio-grid">
+    <div class="portfolio-item" data-cat="web">
+      <div class="portfolio-thumb" style="background:linear-gradient(135deg,#0A1931,#1A6BD1)">🛒</div>
+      <div class="portfolio-info">
+        <h3>ShopStream E-Commerce</h3>
+        <p>Full-stack e-commerce platform with real-time inventory, payments and analytics for 50K+ products.</p>
+        <div class="portfolio-meta"><span class="service-tag">React</span><span class="service-tag">Node.js</span><span class="service-tag">MongoDB</span></div>
+      </div>
+    </div>
+    <div class="portfolio-item" data-cat="mobile">
+      <div class="portfolio-thumb" style="background:linear-gradient(135deg,#1A3A1A,#2ECC71)">🏃</div>
+      <div class="portfolio-info">
+        <h3>FitTrack Mobile App</h3>
+        <p>Cross-platform fitness app with wearable integration, AI coaching and 200K monthly active users.</p>
+        <div class="portfolio-meta"><span class="service-tag">React Native</span><span class="service-tag">Python</span></div>
+      </div>
+    </div>
+    <div class="portfolio-item" data-cat="cloud">
+      <div class="portfolio-thumb" style="background:linear-gradient(135deg,#1A1A3A,#9B59B6)">☁️</div>
+      <div class="portfolio-info">
+        <h3>DataPulse Infrastructure</h3>
+        <p>Migrated monolith to microservices on AWS, cutting deployment time by 70% and infra costs by 35%.</p>
+        <div class="portfolio-meta"><span class="service-tag">AWS</span><span class="service-tag">Kubernetes</span><span class="service-tag">Terraform</span></div>
+      </div>
+    </div>
+    <div class="portfolio-item" data-cat="design">
+      <div class="portfolio-thumb" style="background:linear-gradient(135deg,#3A1A1A,#E74C3C)">🎨</div>
+      <div class="portfolio-info">
+        <h3>FinanceFlow Redesign</h3>
+        <p>Complete UX overhaul of a banking dashboard resulting in 40% better task completion and NPS +28.</p>
+        <div class="portfolio-meta"><span class="service-tag">Figma</span><span class="service-tag">User Research</span></div>
+      </div>
+    </div>
+    <div class="portfolio-item" data-cat="web">
+      <div class="portfolio-thumb" style="background:linear-gradient(135deg,#1A2A3A,#F39C12)">📰</div>
+      <div class="portfolio-info">
+        <h3>NewsNow Media Portal</h3>
+        <p>High-traffic news platform serving 2M+ daily readers, built for speed with a Lighthouse score of 98.</p>
+        <div class="portfolio-meta"><span class="service-tag">Next.js</span><span class="service-tag">CDN</span><span class="service-tag">ElasticSearch</span></div>
+      </div>
+    </div>
+    <div class="portfolio-item" data-cat="mobile">
+      <div class="portfolio-thumb" style="background:linear-gradient(135deg,#0A2A2A,#1ABC9C)">🚕</div>
+      <div class="portfolio-info">
+        <h3>RideLocal App</h3>
+        <p>On-demand ride-sharing app with real-time GPS, driver matching and in-app payments for 3 cities.</p>
+        <div class="portfolio-meta"><span class="service-tag">Flutter</span><span class="service-tag">Firebase</span><span class="service-tag">Stripe</span></div>
+      </div>
+    </div>
+  </div>
+  <!-- Client Logos -->
+  <div style="margin-top:4rem;text-align:center">
+    <span class="section-tag">Trusted By</span>
+    <div style="display:flex;justify-content:center;flex-wrap:wrap;gap:2rem;margin-top:1.5rem">
+      <div style="padding:1rem 2rem;background:rgba(255,255,255,0.05);border-radius:0.75rem;color:var(--grey);font-family:var(--font-head);font-weight:700;font-size:1.1rem">FinanceFlow</div>
+      <div style="padding:1rem 2rem;background:rgba(255,255,255,0.05);border-radius:0.75rem;color:var(--grey);font-family:var(--font-head);font-weight:700;font-size:1.1rem">ShopStream</div>
+      <div style="padding:1rem 2rem;background:rgba(255,255,255,0.05);border-radius:0.75rem;color:var(--grey);font-family:var(--font-head);font-weight:700;font-size:1.1rem">DataPulse</div>
+      <div style="padding:1rem 2rem;background:rgba(255,255,255,0.05);border-radius:0.75rem;color:var(--grey);font-family:var(--font-head);font-weight:700;font-size:1.1rem">NewsNow</div>
+      <div style="padding:1rem 2rem;background:rgba(255,255,255,0.05);border-radius:0.75rem;color:var(--grey);font-family:var(--font-head);font-weight:700;font-size:1.1rem">RideLocal</div>
+    </div>
+  </div>
+</div></section>
+
+<footer class="site-footer"><div class="container">
+  <div class="footer-grid">
+    <div class="footer-brand"><a href="index.html" class="logo">Tech<span>Hub</span></a><p>Building digital products that matter.</p><div class="social-links"><a href="#">𝕏</a><a href="#">in</a><a href="#">⌥</a><a href="#">◎</a></div></div>
+    <div class="footer-col"><h4>Company</h4><a href="about.html">About</a><a href="team.html">Team</a></div>
+    <div class="footer-col"><h4>Services</h4><a href="services.html">Web Dev</a><a href="services.html">Mobile</a></div>
+    <div class="footer-col"><h4>Legal</h4><a href="privacy.html">Privacy Policy</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2026 TechHub.</p><p>Designed with ♥ by TechHub</p></div>
+</div></footer>
+<script src="main.js"></script>
+</body>
+</html>

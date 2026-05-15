@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact – TechHub</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+<header class="site-header"><div class="nav-container">
+  <a href="index.html" class="logo">Tech<span>Hub</span></a>
+  <nav class="main-nav" id="main-nav">
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a>
+    <a href="portfolio.html">Portfolio</a><a href="team.html">Team</a><a href="blog.html">Blog</a>
+    <a href="contact.html" class="active">Contact</a>
+  </nav>
+  <button class="burger" id="burger"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="page-hero"><div class="container">
+  <span class="section-tag">Get in Touch</span>
+  <h1>Let's Build Something <span class="gradient-text">Together</span></h1>
+  <p>Tell us about your project and we'll get back to you within one business day.</p>
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="contact-grid">
+    <div class="contact-info">
+      <span class="section-tag">Contact Details</span>
+      <h2>We'd love to hear from you</h2>
+      <p>Whether you have a project in mind, a question about our services or just want to say hello — our team is here.</p>
+      <div class="contact-details">
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <strong>Headquarters</strong>
+            <span>14 Innovation Quarter, London, EC2A 4PX, United Kingdom</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📧</div>
+          <div>
+            <strong>Email</strong>
+            <span>hello@techhub.dev</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <strong>Phone</strong>
+            <span>+44 20 7123 4567</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🕒</div>
+          <div>
+            <strong>Office Hours</strong>
+            <span>Monday – Friday, 9:00 AM – 6:00 PM GMT</span>
+          </div>
+        </div>
+      </div>
+      <div style="margin-top:2rem">
+        <strong style="display:block;margin-bottom:0.75rem;font-size:0.85rem">Follow Us</strong>
+        <div class="social-links">
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="GitHub">⌥</a>
+          <a href="#" aria-label="Instagram">◎</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-form">
+      <h3 style="margin-bottom:1.5rem">Send us a message</h3>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="fname">First Name *</label>
+          <input type="text" id="fname" placeholder="John" required />
+        </div>
+        <div class="form-group">
+          <label for="lname">Last Name *</label>
+          <input type="text" id="lname" placeholder="Doe" required />
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="email">Email Address *</label>
+        <input type="email" id="email" placeholder="john@company.com" required />
+      </div>
+      <div class="form-group">
+        <label for="company">Company</label>
+        <input type="text" id="company" placeholder="Your Company Ltd" />
+      </div>
+      <div class="form-group">
+        <label for="service">Service of Interest</label>
+        <select id="service">
+          <option value="">Select a service…</option>
+          <option>Web Development</option>
+          <option>Mobile App Development</option>
+          <option>Cloud & DevOps</option>
+          <option>Cybersecurity</option>
+          <option>UI/UX Design</option>
+          <option>Data & Analytics</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="message">Message *</label>
+        <textarea id="message" placeholder="Tell us about your project, goals and timeline…" required></textarea>
+      </div>
+      <button class="btn btn-primary" style="width:100%;justify-content:center;padding:1rem" onclick="submitForm()">Send Message →</button>
+      <div class="form-success" id="form-success">
+        ✓ Thank you! We'll be in touch within one business day.
+      </div>
+    </div>
+  </div>
+
+  <!-- Map placeholder -->
+  <div style="margin-top:4rem;border-radius:var(--radius-lg);overflow:hidden;border:1px solid rgba(255,255,255,0.07);height:300px;background:linear-gradient(135deg,var(--dark-card),rgba(26,107,209,0.1));display:flex;align-items:center;justify-content:center;flex-direction:column;gap:0.75rem">
+    <span style="font-size:3rem">🗺️</span>
+    <p style="color:var(--grey);font-size:0.9rem">14 Innovation Quarter, London EC2A 4PX</p>
+    <a href="https://maps.google.com" target="_blank" class="btn btn-ghost" style="font-size:0.85rem">Open in Google Maps</a>
+  </div>
+</div></section>
+
+<footer class="site-footer"><div class="container">
+  <div class="footer-grid">
+    <div class="footer-brand"><a href="index.html" class="logo">Tech<span>Hub</span></a><p>Building digital products that matter.</p><div class="social-links"><a href="#">𝕏</a><a href="#">in</a><a href="#">⌥</a><a href="#">◎</a></div></div>
+    <div class="footer-col"><h4>Company</h4><a href="about.html">About</a><a href="team.html">Team</a></div>
+    <div class="footer-col"><h4>Services</h4><a href="services.html">All Services</a></div>
+    <div class="footer-col"><h4>Legal</h4><a href="privacy.html">Privacy Policy</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2026 TechHub.</p><p>Designed with ♥ by TechHub</p></div>
+</div></footer>
+<script src="main.js"></script>
+<script>
+function submitForm() {
+  const fname = document.getElementById('fname').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const message = document.getElementById('message').value.trim();
+  if (!fname || !email || !message) {
+    alert('Please fill in all required fields.'); return;
+  }
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    alert('Please enter a valid email address.'); return;
+  }
+  document.getElementById('form-success').style.display = 'block';
+  document.querySelectorAll('.contact-form input, .contact-form textarea, .contact-form select').forEach(el => el.value = '');
+}
+</script>
+</body>
+</html>
